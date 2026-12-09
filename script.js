@@ -901,17 +901,17 @@ initVillageMapStudio();
 // VANTHALAMAMIDI (10390568) SACHIVALAYAM CITIZEN DIRECTORY
 // ============================================================
 const SACHIVALAYAM_OFFICERS = [
-  { emoji: '🗺️', role: 'Village Revenue Officer (VRO)', name: 'Putu Satyanarayana', id: '10390568VRO', phone: '******9761', verified: true, services: 'Land records (1-B / Adangal), Caste, Income & Residence certificates, passbook verification' },
-  { emoji: '💻', role: 'Panchayat Secretary Gr-IV / Digital Asst. (PDA)', name: 'Bonangi Madhavilatha', id: '10390568PDA', phone: '******1898', verified: true, services: 'Online applications, Meeseva / GSWS e-certificates, birth/death registration & citizen receipts' },
-  { emoji: '🎓', role: 'Welfare & Education Assistant (WEA)', name: 'Kimudu Poojitha', id: '10390568WEA', phone: '******0478', verified: true, services: 'Pensions, ration / rice cards, student scholarships & tribal welfare schemes' },
-  { emoji: '📋', role: 'Panchayat Secretary (PS)', name: 'Check at Sachivalayam Desk', id: '10390568PS', phone: 'In-office / GSWS', verified: false, services: 'Gram Panchayat administration, house tax, sanitation, streetlights, Gram Sabha & GP funds' },
-  { emoji: '📐', role: 'Village Surveyor (VS)', name: 'Check at Sachivalayam Desk', id: '10390568VS', phone: 'In-office / GSWS', verified: false, services: 'Land boundary surveys, FMB copy, subdivision & land resurvey verification' },
-  { emoji: '🌾', role: 'Village Agriculture / Horticulture Asst.', name: 'Check at Sachivalayam / RBK', id: '10390568VAA', phone: 'In-office / GSWS', verified: false, services: 'e-Crop registration, crop insurance, soil testing, seeds & farmer input subsidies' },
-  { emoji: '🐄', role: 'Animal Husbandry Assistant', name: 'Check at Sachivalayam / RBK', id: '10390568AHA', phone: 'In-office / GSWS', verified: false, services: 'Livestock vaccination, veterinary first aid, dairy & goat/sheep scheme support' },
-  { emoji: '🏗️', role: 'Village Engineering Assistant', name: 'Check at Sachivalayam Desk', id: '10390568EA', phone: 'In-office / GSWS', verified: false, services: 'Drinking water pipelines, CC roads, drainage, housing layout & rural works' },
-  { emoji: '⚡', role: 'Energy Assistant (Lineman)', name: 'Check at Sachivalayam / APEPDCL', id: '10390568ENA', phone: 'In-office / 1912', verified: false, services: 'New electricity connections, meter issues, transformer/line faults & power grievances' },
-  { emoji: '🏥', role: 'ANM / Village Health Secretary', name: 'Check at Sub-Center / Sachivalayam', id: '10390568ANM', phone: 'In-office / 104', verified: false, services: 'Immunization, maternal & newborn care, health camps & Aarogyasri support' },
-  { emoji: '👮‍♀️', role: 'Mahila Police & Women Protection', name: 'Check at Sachivalayam Desk', id: '10390568MP', phone: 'In-office / 181', verified: false, services: 'Women & child safety, Disha/Abhaya helpline support & local grievance coordination' }
+  { emoji: '🗺️', role: 'Village Revenue Officer (VRO)', name: 'Name to confirm for 2026', id: '10390568VRO', phone: 'Confirm at Sachivalayam', verified: false, services: 'Land records (1-B / Adangal), Caste, Income & Residence certificates, passbook verification' },
+  { emoji: '💻', role: 'Panchayat Secretary Gr-IV / Digital Asst. (PDA)', name: 'Name to confirm for 2026', id: '10390568PDA', phone: 'Confirm at Sachivalayam', verified: false, services: 'Online applications, Meeseva / GSWS e-certificates, birth/death registration & citizen receipts' },
+  { emoji: '🎓', role: 'Welfare & Education Assistant (WEA)', name: 'Name to confirm for 2026', id: '10390568WEA', phone: 'Confirm at Sachivalayam', verified: false, services: 'Pensions, ration / rice cards, student scholarships & tribal welfare schemes' },
+  { emoji: '📋', role: 'Panchayat Secretary (PS)', name: 'Name to confirm for 2026', id: '10390568PS', phone: 'In-office / GSWS', verified: false, services: 'Gram Panchayat administration, house tax, sanitation, streetlights, Gram Sabha & GP funds' },
+  { emoji: '📐', role: 'Village Surveyor (VS)', name: 'Name to confirm for 2026', id: '10390568VS', phone: 'In-office / GSWS', verified: false, services: 'Land boundary surveys, FMB copy, subdivision & land resurvey verification' },
+  { emoji: '🌾', role: 'Village Agriculture / Horticulture Asst.', name: 'Name to confirm for 2026', id: '10390568VAA', phone: 'In-office / GSWS', verified: false, services: 'e-Crop registration, crop insurance, soil testing, seeds & farmer input subsidies' },
+  { emoji: '🐄', role: 'Animal Husbandry Assistant', name: 'Name to confirm for 2026', id: '10390568AHA', phone: 'In-office / GSWS', verified: false, services: 'Livestock vaccination, veterinary first aid, dairy & goat/sheep scheme support' },
+  { emoji: '🏗️', role: 'Village Engineering Assistant', name: 'Name to confirm for 2026', id: '10390568EA', phone: 'In-office / GSWS', verified: false, services: 'Drinking water pipelines, CC roads, drainage, housing layout & rural works' },
+  { emoji: '⚡', role: 'Energy Assistant (Lineman)', name: 'Name to confirm for 2026', id: '10390568ENA', phone: 'In-office / 1912', verified: false, services: 'New electricity connections, meter issues, transformer/line faults & power grievances' },
+  { emoji: '🏥', role: 'ANM / Village Health Secretary', name: 'Name to confirm for 2026', id: '10390568ANM', phone: 'In-office / 104', verified: false, services: 'Immunization, maternal & newborn care, health camps & Aarogyasri support' },
+  { emoji: '👮‍♀️', role: 'Mahila Police & Women Protection', name: 'Name to confirm for 2026', id: '10390568MP', phone: 'In-office / 181', verified: false, services: 'Women & child safety, Disha/Abhaya helpline support & local grievance coordination' }
 ];
 
 const SACHIVALAYAM_VOLUNTEERS = [
@@ -937,10 +937,10 @@ const SACHIVALAYAM_VOLUNTEERS = [
 ];
 
 const CITIZEN_SERVICE_GUIDE = [
-  { title: '📜 Caste, Income & Residence Certificate', who: 'Meet: Bonangi Madhavilatha (PDA) & Putu Satyanarayana (VRO)', docs: 'Bring Aadhaar Card, Ration/Rice Card, Passport Photo, School Study Certificate (for Caste), and Application Form.' },
-  { title: '🏠 Land Passbook, Mutation (1-B) & Survey', who: 'Meet: Putu Satyanarayana (VRO) & Village Surveyor', docs: 'Bring Registered Sale Deed / Patta, Old Pattadar Passbook, Aadhaar Card, and Encumbrance/Tax receipt.' },
-  { title: '💰 Pensions & Student Welfare Schemes', who: 'Meet: Kimudu Poojitha (WEA)', docs: 'Bring Aadhaar Card, Bank Passbook, Ration Card, Age/Disability/Widow Certificate (as applicable).' },
-  { title: '🍚 New Ration / Rice Card & e-KYC', who: 'Meet: Kimudu Poojitha (WEA) & Bonangi Madhavilatha (PDA)', docs: 'Bring Aadhaar Cards of all family members, Marriage/Birth Certificate for additions, and mobile for OTP.' },
+  { title: '📜 Caste, Income & Residence Certificate', who: 'Meet: Name to confirm for 2026 (PDA) & Name to confirm for 2026 (VRO)', docs: 'Bring Aadhaar Card, Ration/Rice Card, Passport Photo, School Study Certificate (for Caste), and Application Form.' },
+  { title: '🏠 Land Passbook, Mutation (1-B) & Survey', who: 'Meet: Name to confirm for 2026 (VRO) & Village Surveyor', docs: 'Bring Registered Sale Deed / Patta, Old Pattadar Passbook, Aadhaar Card, and Encumbrance/Tax receipt.' },
+  { title: '💰 Pensions & Student Welfare Schemes', who: 'Meet: Name to confirm for 2026 (WEA)', docs: 'Bring Aadhaar Card, Bank Passbook, Ration Card, Age/Disability/Widow Certificate (as applicable).' },
+  { title: '🍚 New Ration / Rice Card & e-KYC', who: 'Meet: Name to confirm for 2026 (WEA) & Name to confirm for 2026 (PDA)', docs: 'Bring Aadhaar Cards of all family members, Marriage/Birth Certificate for additions, and mobile for OTP.' },
   { title: '🛠️ MGNREGA Job Card & Work Muster', who: 'Meet: MGNREGA Field Assistant & Panchayat Secretary', docs: 'Bring Family Aadhaar Cards, Bank/Post Office Passbook, and 2 Passport Photos.' },
   { title: '💧 Drinking Water, Streetlights & Sanitation', who: 'Meet: Panchayat Secretary & Engineering Assistant', docs: 'Submit complaint with Ward/Hamlet name & Cluster number at Sachivalayam desk or Spandana/PGRS.' }
 ];

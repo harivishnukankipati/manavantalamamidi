@@ -70,15 +70,15 @@
       <p class="hero-para">A breathtaking tribal village nestled deep in the Eastern Ghats of Andhra Pradesh — where nature, culture and tradition meet.</p>
       <div class="hero-stats">
         <div class="stat-box" data-delay="0">
-          <span class="count" data-target="20">0</span>
+          <span class="count" data-target="16">0</span>
           <span class="count-label">Villages</span>
         </div>
         <div class="stat-box" data-delay="100">
-          <span class="count" data-target="8">0</span>
+          <span class="count" data-target="7">0</span>
           <span class="count-label">Revenue Villages</span>
         </div>
         <div class="stat-box" data-delay="200">
-          <span class="count" data-target="12">0</span>
+          <span class="count" data-target="9">0</span>
           <span class="count-label">Hamlets</span>
         </div>
         <div class="stat-box" data-delay="300">
@@ -165,9 +165,9 @@
 
       <!-- Filter Tabs -->
       <div class="filter-tabs">
-        <button class="filter-btn active" data-filter="all">All (20)</button>
-        <button class="filter-btn" data-filter="revenue">Revenue Villages (8)</button>
-        <button class="filter-btn" data-filter="hamlet">Hamlets (12)</button>
+        <button class="filter-btn active" data-filter="all">All (16)</button>
+        <button class="filter-btn" data-filter="revenue">Revenue Villages (7)</button>
+        <button class="filter-btn" data-filter="hamlet">Hamlets (9)</button>
       </div>
 
       <!-- Search -->
@@ -226,13 +226,6 @@
           <div class="v-name-en">Ganjigedda</div>
           <div class="v-click-hint">📍 Show on Map &amp; Route →</div>
         </div>
-        <div class="v-card revenue reveal-card" data-type="revenue" data-name="kandulapalem">
-          <div class="v-type-tag revenue">Revenue Village</div>
-          <div class="v-emoji">🏡</div>
-          <div class="v-name">కందులపాలెం</div>
-          <div class="v-name-en">Kandulapalem</div>
-          <div class="v-click-hint">📍 Show on Map &amp; Route →</div>
-        </div>
         <div class="v-card revenue reveal-card" data-type="revenue" data-name="vanajaparthi">
           <div class="v-type-tag revenue">Revenue Village</div>
           <div class="v-emoji">🏡</div>
@@ -241,13 +234,6 @@
           <div class="v-click-hint">📍 Show on Map &amp; Route →</div>
         </div>
         <!-- Hamlets -->
-        <div class="v-card hamlet reveal-card" data-type="hamlet" data-name="chantada">
-          <div class="v-type-tag hamlet">Hamlet</div>
-          <div class="v-emoji">🛖</div>
-          <div class="v-name">చంతడ</div>
-          <div class="v-name-en">Chantada</div>
-          <div class="v-click-hint">📍 Show on Map &amp; Route →</div>
-        </div>
         <div class="v-card hamlet reveal-card" data-type="hamlet" data-name="joduru">
           <div class="v-type-tag hamlet">Hamlet</div>
           <div class="v-emoji">🛖</div>
@@ -304,25 +290,11 @@
           <div class="v-name-en">Poolabanda</div>
           <div class="v-click-hint">📍 Show on Map &amp; Route →</div>
         </div>
-        <div class="v-card hamlet reveal-card" data-type="hamlet" data-name="thotagunnalu">
-          <div class="v-type-tag hamlet">Hamlet</div>
-          <div class="v-emoji">🛖</div>
-          <div class="v-name">తోటగున్నాలు</div>
-          <div class="v-name-en">Thotagunnalu</div>
-          <div class="v-click-hint">📍 Show on Map &amp; Route →</div>
-        </div>
         <div class="v-card hamlet reveal-card" data-type="hamlet" data-name="bandalu">
           <div class="v-type-tag hamlet">Hamlet</div>
           <div class="v-emoji">🛖</div>
           <div class="v-name">బండాలు</div>
           <div class="v-name-en">Bandalu</div>
-          <div class="v-click-hint">📍 Show on Map &amp; Route →</div>
-        </div>
-        <div class="v-card hamlet reveal-card" data-type="hamlet" data-name="modapalle">
-          <div class="v-type-tag hamlet">Hamlet</div>
-          <div class="v-emoji">🛖</div>
-          <div class="v-name">మోదపల్లి</div>
-          <div class="v-name-en">Modapalle</div>
           <div class="v-click-hint">📍 Show on Map &amp; Route →</div>
         </div>
       </div>
@@ -475,6 +447,19 @@
         <h2>పంచాయతీ <span class="highlight-word-light">అధికారులు</span></h2>
         <p>Elected representatives & Grama Sachivalayam functionaries</p>
       </div>
+      <aside class="officer-roster-update" aria-label="2026 officer roster status">
+        <div class="officer-roster-card">
+          <h3>2026 Elected Panchayat Roster</h3>
+          <p><b>Sarpanch &amp; ward members:</b> Add names after confirming the official APSEC results.</p>
+          <p><b>Upa-Sarpanch:</b> Add the name after ward members elect the post.</p>
+          <a href="https://sec-ems.ap.gov.in/" target="_blank" rel="noopener noreferrer">Check AP State Election Commission results ↗</a>
+        </div>
+        <div class="officer-roster-card">
+          <h3>2026 Sachivalayam Postings</h3>
+          <p>Officer names and assignments are marked for confirmation against the current GSWS posting list.</p>
+          <a href="https://sgsw.ap.gov.in/GSWS/Home/Main" target="_blank" rel="noopener noreferrer">Check official GSWS postings ↗</a>
+        </div>
+      </aside>
 
       <!-- Officer category tabs -->
       <div class="officer-tabs">
@@ -488,15 +473,15 @@
         <div class="officer-panel active" id="panel-elected">
           <div class="officer-grid">
             <div class="o-card flip-card reveal-card" onclick="openOfficerModal('Sarpanch','సర్పంచ్','🧑‍💼','Elected Head of the Gram Panchayat','• Presides over Gram Sabha meetings\n• Signs all Panchayat resolutions\n• Oversees village development works\n• Represents the GP at Mandal level\n• Convenes quarterly Gram Sabhas')">
-              <div class="flip-front"><div class="o-emoji">🧑‍💼</div><h4>Sarpanch</h4><p class="o-tel">సర్పంచ్</p><p class="o-role">Head of Gram Panchayat</p><span class="flip-hint">Tap to know more ↩</span></div>
+              <div class="flip-front"><div class="o-emoji">🧑‍💼</div><h4>Sarpanch</h4><p class="o-tel">సర్పంచ్</p><p class="o-role">Head of Gram Panchayat · Name to confirm for 2026</p><span class="flip-hint">Tap to know more ↩</span></div>
               <div class="flip-back"><h4>Sarpanch</h4><p>Elected head. Presides over Gram Sabha and all Panchayat decisions. Represents the village at Mandal level.</p></div>
             </div>
             <div class="o-card flip-card reveal-card" onclick="openOfficerModal('Upa-Sarpanch','ఉప సర్పంచ్','🧑‍💼','Deputy Head of the Gram Panchayat','• Assists the Sarpanch in duties\n• Presides in absence of Sarpanch\n• Elected from among Ward Members\n• Coordinates ward-level issues')">
-              <div class="flip-front"><div class="o-emoji">🧑‍💼</div><h4>Upa-Sarpanch</h4><p class="o-tel">ఉప సర్పంచ్</p><p class="o-role">Deputy Head</p><span class="flip-hint">Tap to know more ↩</span></div>
+              <div class="flip-front"><div class="o-emoji">🧑‍💼</div><h4>Upa-Sarpanch</h4><p class="o-tel">ఉప సర్పంచ్</p><p class="o-role">Deputy Head · Name to confirm for 2026</p><span class="flip-hint">Tap to know more ↩</span></div>
               <div class="flip-back"><h4>Upa-Sarpanch</h4><p>Deputy to the Sarpanch, elected from Ward Members. Presides over meetings in the Sarpanch's absence.</p></div>
             </div>
             <div class="o-card flip-card reveal-card" onclick="openOfficerModal('Ward Members','వార్డు సభ్యులు','👥','Elected Ward Representatives','• Represent individual wards/habitations\n• Voice grievances of ward citizens\n• Vote on GP resolutions\n• Oversee ward-level development works\n• Participate in Gram Sabha')">
-              <div class="flip-front"><div class="o-emoji">👥</div><h4>Ward Members</h4><p class="o-tel">వార్డు సభ్యులు</p><p class="o-role">Ward Representatives</p><span class="flip-hint">Tap to know more ↩</span></div>
+              <div class="flip-front"><div class="o-emoji">👥</div><h4>Ward Members</h4><p class="o-tel">వార్డు సభ్యులు</p><p class="o-role">Ward Representatives · Names to confirm for 2026</p><span class="flip-hint">Tap to know more ↩</span></div>
               <div class="flip-back"><h4>Ward Members</h4><p>Elected representatives for each ward. Participate in GP meetings and voice concerns of their ward citizens.</p></div>
             </div>
           </div>
@@ -508,14 +493,14 @@
             <div class="o-card num-card reveal-card" data-num="1" onclick="openOfficerModal('Panchayat Secretary','పంచాయతీ కార్యదర్శి','📋','Chief Administrative Officer','• Manages Panchayat funds & accounts\n• Maintains birth/death records\n• Convenes Gram Sabha meetings\n• Handles property tax collection\n• Implements government schemes\n• Files all mandatory Panchayat reports')">
               <div class="num-badge">1</div><div class="o-emoji">📋</div><h4>Panchayat Secretary</h4><p class="o-tel">పంచాయతీ కార్యదర్శి</p><p class="o-role">Chief Admin Officer — manages funds, taxes & records</p>
             </div>
-            <div class="o-card num-card reveal-card" data-num="2" onclick="openOfficerModal('Village Revenue Officer (VRO)','గ్రామ రెవెన్యూ అధికారి · Putu Satyanarayana','🗺️','ID: 10390568VRO · Phone: ******9761','• Posted Officer: Putu Satyanarayana\n• Maintains land records (Pahani / Adangal)\n• Issues caste, income & residence certificates\n• Processes land mutation (1-B) & passbook corrections\n• Conducts field verification for revenue services')">
-              <div class="num-badge">2</div><div class="o-emoji">🗺️</div><h4>Village Revenue Officer</h4><p class="o-tel">Putu Satyanarayana · ******9761</p><p class="o-role">VRO (10390568VRO) — land records, revenue &amp; certificates</p>
+            <div class="o-card num-card reveal-card" data-num="2" onclick="openOfficerModal('Village Revenue Officer (VRO)','గ్రామ రెవెన్యూ అధికారి · Name to confirm for 2026','🗺️','ID: 10390568VRO · Phone: Confirm current contact at office','• Posted Officer: Name to confirm for 2026\n• Maintains land records (Pahani / Adangal)\n• Issues caste, income & residence certificates\n• Processes land mutation (1-B) & passbook corrections\n• Conducts field verification for revenue services')">
+              <div class="num-badge">2</div><div class="o-emoji">🗺️</div><h4>Village Revenue Officer</h4><p class="o-tel">Name to confirm for 2026 · Confirm current contact at office</p><p class="o-role">VRO (10390568VRO) — land records, revenue &amp; certificates</p>
             </div>
-            <div class="o-card num-card reveal-card" data-num="3" onclick="openOfficerModal('Welfare & Education Assistant','సంక్షేమ & విద్య సహాయకుడు · Kimudu Poojitha','🎓','ID: 10390568WEA · Phone: ******0478','• Posted Officer: Kimudu Poojitha\n• Processes NTR Bharosa pensions & welfare applications\n• Handles rice / ration card services\n• Manages scholarships & student welfare schemes\n• Assists eligible families with doorstep welfare delivery')">
-              <div class="num-badge">3</div><div class="o-emoji">🎓</div><h4>Welfare &amp; Education Asst.</h4><p class="o-tel">Kimudu Poojitha · ******0478</p><p class="o-role">WEA (10390568WEA) — pensions, ration cards &amp; welfare</p>
+            <div class="o-card num-card reveal-card" data-num="3" onclick="openOfficerModal('Welfare & Education Assistant','సంక్షేమ & విద్య సహాయకుడు · Name to confirm for 2026','🎓','ID: 10390568WEA · Phone: Confirm current contact at office','• Posted Officer: Name to confirm for 2026\n• Processes NTR Bharosa pensions & welfare applications\n• Handles rice / ration card services\n• Manages scholarships & student welfare schemes\n• Assists eligible families with doorstep welfare delivery')">
+              <div class="num-badge">3</div><div class="o-emoji">🎓</div><h4>Welfare &amp; Education Asst.</h4><p class="o-tel">Name to confirm for 2026 · Confirm current contact at office</p><p class="o-role">WEA (10390568WEA) — pensions, ration cards &amp; welfare</p>
             </div>
-            <div class="o-card num-card reveal-card" data-num="4" onclick="openOfficerModal('Digital Assistant (PDA)','డిజిటల్ అసిస్టెంట్ · Bonangi Madhavilatha','💻','ID: 10390568PDA · Phone: ******1898','• Posted Officer: Bonangi Madhavilatha\n• Panchayat Secretary Grade-IV / Digital Assistant\n• Handles online citizen applications & e-certificates\n• Operates Sachivalayam IT & Meeseva online portals\n• Maintains digital village records & receipts')">
-              <div class="num-badge">4</div><div class="o-emoji">💻</div><h4>Digital Assistant (PDA)</h4><p class="o-tel">Bonangi Madhavilatha · ******1898</p><p class="o-role">PDA (10390568PDA) — online services, e-certificates &amp; portals</p>
+            <div class="o-card num-card reveal-card" data-num="4" onclick="openOfficerModal('Digital Assistant (PDA)','డిజిటల్ అసిస్టెంట్ · Name to confirm for 2026','💻','ID: 10390568PDA · Phone: Confirm current contact at office','• Posted Officer: Name to confirm for 2026\n• Panchayat Secretary Grade-IV / Digital Assistant\n• Handles online citizen applications & e-certificates\n• Operates Sachivalayam IT & Meeseva online portals\n• Maintains digital village records & receipts')">
+              <div class="num-badge">4</div><div class="o-emoji">💻</div><h4>Digital Assistant (PDA)</h4><p class="o-tel">Name to confirm for 2026 · Confirm current contact at office</p><p class="o-role">PDA (10390568PDA) — online services, e-certificates &amp; portals</p>
             </div>
             <div class="o-card num-card reveal-card" data-num="5" onclick="openOfficerModal('Village Surveyor','గ్రామ సర్వేయర్','📐','Land Survey & Measurement','• Conducts land measurement surveys\n• Maintains FMB (Field Measurement Book)\n• Resolves land boundary disputes\n• Assists with land resurvey schemes\n• Issues survey-based land records')">
               <div class="num-badge">5</div><div class="o-emoji">📐</div><h4>Village Surveyor</h4><p class="o-tel">గ్రామ సర్వేయర్</p><p class="o-role">Land surveys, FMB & boundary records</p>
@@ -568,25 +553,25 @@
           <div class="svc-icon" style="--c:#1a6b3c">📜</div>
           <h4>Certificates</h4>
           <ul><li>Caste Certificate</li><li>Income Certificate</li><li>Residence Certificate</li><li>Birth &amp; Death Certificate</li></ul>
-          <div class="svc-officer"><span>👮 Contact Officer:</span><b>Bonangi Madhavilatha (Digital Asst.)</b><small>ID: 10390568PDA · ******1898</small></div>
+          <div class="svc-officer"><span>👮 Contact Officer:</span><b>Name to confirm for 2026 (Digital Asst.)</b><small>ID: 10390568PDA · Confirm current contact at office</small></div>
         </div>
         <div class="svc-card reveal-card">
           <div class="svc-icon" style="--c:#d4a843">🏠</div>
           <h4>Land Services</h4>
           <ul><li>Land Mutation (1-B)</li><li>Passbook Corrections</li><li>Survey &amp; Boundaries</li><li>FMB Copy</li></ul>
-          <div class="svc-officer"><span>👮 Contact Officer:</span><b>Putu Satyanarayana (VRO) &amp; Surveyor</b><small>ID: 10390568VRO · ******9761</small></div>
+          <div class="svc-officer"><span>👮 Contact Officer:</span><b>Name to confirm for 2026 (VRO) &amp; Surveyor</b><small>ID: 10390568VRO · Confirm current contact at office</small></div>
         </div>
         <div class="svc-card reveal-card">
           <div class="svc-icon" style="--c:#7c3aed">💰</div>
           <h4>Welfare Schemes</h4>
           <ul><li>Old Age &amp; Widow Pensions</li><li>Scholarships &amp; Education Aid</li><li>Tribal &amp; Student Welfare</li><li>Scheme Eligibility Check</li></ul>
-          <div class="svc-officer"><span>👮 Contact Officer:</span><b>Kimudu Poojitha (Welfare &amp; Edu. Asst.)</b><small>ID: 10390568WEA · ******0478</small></div>
+          <div class="svc-officer"><span>👮 Contact Officer:</span><b>Name to confirm for 2026 (Welfare &amp; Edu. Asst.)</b><small>ID: 10390568WEA · Confirm current contact at office</small></div>
         </div>
         <div class="svc-card reveal-card">
           <div class="svc-icon" style="--c:#e85d3a">🍚</div>
           <h4>Ration &amp; Food</h4>
           <ul><li>New Rice / Ration Card</li><li>Member Addition / Splitting</li><li>e-KYC &amp; Card Corrections</li><li>Civil Supplies Support</li></ul>
-          <div class="svc-officer"><span>👮 Contact Officer:</span><b>Kimudu Poojitha (WEA) &amp; Bonangi Madhavilatha (PDA)</b><small>Sachivalayam Code: 10390568</small></div>
+          <div class="svc-officer"><span>👮 Contact Officer:</span><b>Name to confirm for 2026 (WEA) &amp; Name to confirm for 2026 (PDA)</b><small>Sachivalayam Code: 10390568</small></div>
         </div>
         <div class="svc-card reveal-card">
           <div class="svc-icon" style="--c:#059669">🏥</div>
@@ -611,8 +596,8 @@
             <p>Paderu Mandal (Rural) · Alluri Sitharama Raju District <em>(formerly Visakhapatnam)</em> · Covered Panchayats: <strong>Vanthalamamidi, Modapalle</strong></p>
           </div>
           <div class="sachi-banner-actions">
-            <a class="sachi-link-btn primary" href="https://share.google/WNS9Hu0Hdyfz0zKgZ" target="_blank" rel="noopener noreferrer">🔗 Sachivalayam Directory (10390568) ↗</a>
-            <a class="sachi-link-btn" href="https://sgsw.ap.gov.in/" target="_blank" rel="noopener noreferrer">🌐 AP Sachivalayam (SGSW)</a>
+            <a class="sachi-link-btn primary" href="https://sgsw.ap.gov.in/GSWS/Home/Main" target="_blank" rel="noopener noreferrer">🔗 Official GSWS / Sachivalayam Portal ↗</a>
+            <a class="sachi-link-btn" href="https://vswsonline.ap.gov.in/" target="_blank" rel="noopener noreferrer">🌐 AP Seva Citizen Services ↗</a>
           </div>
         </div>
 
@@ -630,7 +615,7 @@
 
         <div class="sachi-panel active" id="sachi-pane-officers">
           <div class="sachi-grid" id="sachiOfficersGrid"></div>
-          <p class="sachi-note">ℹ️ Verified officer names, user IDs, and masked mobile digits (`******XXXX`) are from the public <b>Vanthalamamidi (10390568)</b> Sachivalayam directory; unmasked numbers and live transfer updates can be checked at the Sachivalayam desk or <a href="https://sgsw.ap.gov.in/" target="_blank" rel="noopener noreferrer">sgsw.ap.gov.in</a>.</p>
+          <p class="sachi-note">Current 2026 officer names, assignments, and contact details need confirmation against the latest GSWS posting list. Visit the official portal or check at the Sachivalayam desk for current postings.</p>
         </div>
 
         <div class="sachi-panel" id="sachi-pane-volunteers">
@@ -879,10 +864,57 @@
           </div>
         </div>
 
+        <!-- Coffee, culture and water highlights with regional photos and videos -->
+        <article class="h-card has-photo heritage-media-card reveal-card" style="--gc:linear-gradient(135deg,#44260a,#8b6914)">
+          <div class="h-photo">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Araku_Coffee_Plantation.jpg/960px-Araku_Coffee_Plantation.jpg" alt="Shade-grown coffee plants beneath tall trees in Araku Valley" loading="lazy" decoding="async" />
+            <span class="h-photo-badge" aria-hidden="true">☕</span>
+          </div>
+          <div class="h-body">
+            <span class="h-tel">Araku coffee agroforests</span>
+            <h4>Coffee Plantations</h4>
+            <p>Explore the shade-grown Arabica coffee agroforests of the Eastern Ghats and the farmers who care for them.</p>
+            <a class="heritage-photo-credit" href="https://commons.wikimedia.org/wiki/File:Araku_Coffee_Plantation.jpg" target="_blank" rel="noopener noreferrer">Photo: Amartyabag · CC BY-SA 3.0</a>
+            <div class="heritage-video">
+              <iframe src="https://www.youtube-nocookie.com/embed/5Fub59UKLEc?rel=0" title="Andhra Pradesh Tourism: Araku coffee plantation" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+            <span class="heritage-video-label">Watch: Andhra Pradesh Tourism</span>
+          </div>
+        </article>
+        <article class="h-card has-photo heritage-media-card reveal-card" style="--gc:linear-gradient(135deg,#4c1d95,#7c3aed)">
+          <div class="h-photo">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Tribal_Women_Dhimsa_Dance_of_Andhra_Pradesh.jpg/960px-Tribal_Women_Dhimsa_Dance_of_Andhra_Pradesh.jpg" alt="Women performing the traditional Dhimsa dance in the Araku region" loading="lazy" decoding="async" />
+            <span class="h-photo-badge" aria-hidden="true">🎭</span>
+          </div>
+          <div class="h-body">
+            <span class="h-tel">Dhimsa dance</span>
+            <h4>Tribal Culture</h4>
+            <p>Dhimsa is a community dance of the Araku region, performed at festivals and celebrations across the Eastern Ghats.</p>
+            <a class="heritage-photo-credit" href="https://commons.wikimedia.org/wiki/File:Tribal_Women_Dhimsa_Dance_of_Andhra_Pradesh.jpg" target="_blank" rel="noopener noreferrer">Photo: Harshavizag · CC BY-SA 4.0</a>
+            <div class="heritage-video">
+              <iframe src="https://www.youtube-nocookie.com/embed/6QZcxfcWJ8E?rel=0" title="Dhimsa tribal dance performance in Araku, Andhra Pradesh" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+            <span class="heritage-video-label">Watch: Dhimsa dance in Araku</span>
+          </div>
+        </article>
+        <article class="h-card has-photo heritage-media-card reveal-card" style="--gc:linear-gradient(135deg,#0c4a6e,#0284c7)">
+          <div class="h-photo">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/Kothapally_water_falls.jpg/960px-Kothapally_water_falls.jpg" alt="Water flowing over rocks at Kothapally Waterfalls near Paderu" loading="lazy" decoding="async" />
+            <span class="h-photo-badge" aria-hidden="true">🌊</span>
+          </div>
+          <div class="h-body">
+            <span class="h-tel">Kothapally Waterfalls</span>
+            <h4>Waterfalls &amp; Streams</h4>
+            <p>See Kothapally Waterfalls near Paderu, where Eastern Ghats streams tumble over forest rocks.</p>
+            <a class="heritage-photo-credit" href="https://commons.wikimedia.org/wiki/File:Kothapally_water_falls.jpg" target="_blank" rel="noopener noreferrer">Photo: Preetham y · CC BY-SA 4.0</a>
+            <div class="heritage-video">
+              <iframe src="https://www.youtube-nocookie.com/embed/VzUtevjSp5g?rel=0" title="Kothapally Waterfalls near Paderu" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+            <span class="heritage-video-label">Watch: Kothapally Waterfalls</span>
+          </div>
+        </article>
+
         <!-- 3 Rich Heritage Cards -->
-        <div class="h-card reveal-card" style="--gc:linear-gradient(135deg,#4c1d95,#7c3aed)"><div class="h-emoji">🎭</div><h4>Tribal Culture</h4><p>Vibrant tribal festivals like Itukala Panduga, Chaitra Jatara &amp; traditional Dhimsa dance forms.</p></div>
-        <div class="h-card reveal-card" style="--gc:linear-gradient(135deg,#44260a,#8b6914)"><div class="h-emoji">☕</div><h4>Coffee Plantations</h4><p>Part of the famous Araku Valley coffee belt — high-quality Arabica coffee &amp; black pepper grown here.</p></div>
-        <div class="h-card reveal-card" style="--gc:linear-gradient(135deg,#0c4a6e,#0284c7)"><div class="h-emoji">🌊</div><h4>Waterfalls &amp; Streams</h4><p>Beautiful natural waterfalls and crystal-clear streams in surrounding hills — a hidden gem of AP.</p></div>
       </div>
     </div>
   </section>
@@ -908,7 +940,7 @@
             <li><span>PIN Code</span><b>531024 · AP</b></li>
           </ul>
           <div class="portal-links compact-top">
-            <a class="portal-btn" href="https://share.google/WNS9Hu0Hdyfz0zKgZ" target="_blank" rel="noopener noreferrer"><span>📋 Sachivalayam Directory (10390568)</span><small>Staff &amp; Clusters ↗</small></a>
+            <a class="portal-btn" href="https://sgsw.ap.gov.in/GSWS/Home/Main" target="_blank" rel="noopener noreferrer"><span>🏛️ Official GSWS / Sachivalayam Portal</span><small>sgsw.ap.gov.in ↗</small></a>
           </div>
         </div>
 
@@ -917,18 +949,18 @@
           <h4>👷 VB-G RAM G / MGNREGA (Vanthalamamidi)</h4>
           <div class="portal-links">
             <a class="portal-btn highlight-portal" href="https://vbgramg.dord.gov.in/VBGRAMG/home.aspx" target="_blank" rel="noopener noreferrer"><span>🏛️ VB-G RAM G Official Home Portal</span><small>vbgramg.dord.gov.in ↗</small></a>
-            <a class="portal-btn" href="https://vbgramgrep.dord.gov.in/VBGRAMG/writereaddata/state_out/jobcardreg_0203010010_eng.html" target="_blank" rel="noopener noreferrer"><span>📄 Vanthalamamidi Job Card Register</span><small>Code: 0203010010 ↗</small></a>
+            <a class="portal-btn" href="https://mnregaweb4.nic.in/netnrega/workers/wrkinfo.aspx" target="_blank" rel="noopener noreferrer"><span>📄 Official Job Card / Worker Lookup</span><small>Select Andhra Pradesh → Paderu → Panchayat ↗</small></a>
             <a class="portal-btn" href="https://vbgramg.dord.gov.in/VBGRAMG/" target="_blank" rel="noopener noreferrer"><span>📊 State &amp; Panchayat Reports Menu</span><small>vbgramg.dord.gov.in/VBGRAMG ↗</small></a>
           </div>
-          <p class="portal-note">ℹ️ Use the <b>Home Portal</b> above if a direct <code>vbgramgrep</code> report link expires (404) or restricts directory access (403): open Reports → select <b>Andhra Pradesh → ASR / Visakhapatnam → Paderu → Vanthalamamidi</b>.</p>
+          <p class="portal-note">ℹ️ The employment portal can change report URLs. Use the official worker lookup to search by job card or select <b>Andhra Pradesh → Paderu → Vanthalamamidi</b>; use the Home Portal above for current scheme reports.</p>
         </div>
 
         <div class="contact-card glass-card reveal-card">
           <div class="card-glow purple"></div>
           <h4>🔗 AP State Official Portals</h4>
           <div class="portal-links">
-            <a class="portal-btn" href="https://sgsw.ap.gov.in/" target="_blank" rel="noopener noreferrer"><span>🌐 AP Grama Sachivalayam (SGSW)</span><small>sgsw.ap.gov.in ↗</small></a>
-            <a class="portal-btn" href="https://apseva.ap.gov.in" target="_blank" rel="noopener noreferrer"><span>📲 AP Seva Citizen Portal</span><small>apseva.ap.gov.in ↗</small></a>
+            <a class="portal-btn" href="https://sgsw.ap.gov.in/GSWS/Home/Main" target="_blank" rel="noopener noreferrer"><span>🌐 AP Grama Sachivalayam (SGSW)</span><small>sgsw.ap.gov.in ↗</small></a>
+            <a class="portal-btn" href="https://vswsonline.ap.gov.in/" target="_blank" rel="noopener noreferrer"><span>📲 AP Seva Citizen Portal</span><small>vswsonline.ap.gov.in ↗</small></a>
             <a class="portal-btn" href="https://meebhoomi.ap.gov.in" target="_blank" rel="noopener noreferrer"><span>🏠 Meebhoomi (Adangal &amp; 1-B)</span><small>meebhoomi.ap.gov.in ↗</small></a>
             <a class="portal-btn" href="https://onlineap.meeseva.gov.in" target="_blank" rel="noopener noreferrer"><span>📋 AP MeeSeva Citizen Services</span><small>onlineap.meeseva.gov.in ↗</small></a>
             <a class="portal-btn" href="https://allurisitharamaraju.ap.gov.in" target="_blank" rel="noopener noreferrer"><span>🏔️ Alluri Sitharama Raju District</span><small>allurisitharamaraju.ap.gov.in ↗</small></a>
@@ -968,6 +1000,22 @@
           <p class="f-quote-en">"Our village is our gold"</p>
         </div>
       </div>
+      <div class="footer-culture">
+        <h4>Our Culture &amp; Traditions</h4>
+        <div class="footer-culture-gallery">
+          <figure class="footer-culture-card">
+            <img src="villages-bg2.jpg" alt="Villagers trading local produce at the weekly market" loading="lazy" />
+            <figcaption>Weekly Santhe</figcaption>
+          </figure>
+          <figure class="footer-culture-card">
+            <img src="hl-tamarind.jpg" alt="Traditional baskets of forest harvest" loading="lazy" />
+            <figcaption>Forest Harvest</figcaption>
+          </figure>
+          <figure class="footer-culture-card">
+            <img src="hl-ragi.jpg" alt="Finger millet growing in the village hills" loading="lazy" />
+            <figcaption>Hill Millets</figcaption>
+          </figure>
+        </div></div>
       <div class="footer-bottom">
         <p>© 2024 Mana Vantlamamidi Village Directory · Paderu Mandal, Alluri Sitharama Raju District, Andhra Pradesh</p>
         <p>Made with ❤️ for our village</p>
